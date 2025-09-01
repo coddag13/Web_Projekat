@@ -48,6 +48,7 @@ namespace projekatWebProgramiranje.Repositories
             {
                 return GetAll().FirstOrDefault(r => r.Id == id);
             }
+            
 
             // Rezervacije za datog putnika
             public List<Rezervacija> GetByPutnik(string putnikKorisnickoIme)

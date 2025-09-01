@@ -8,7 +8,14 @@
     "DatumRodjenja": "01/01/2000",
     "Email": "mika@example.com",
     "BrojPasosa": "A1234567",
-    "Rezervacije": []
+    "Rezervacije": [
+      1000,
+      1001,
+      1004,
+      1005,
+      1006,
+      1007
+    ]
   },
   {
     "KorisnickoIme": "zika",
@@ -19,7 +26,10 @@
     "DatumRodjenja": "12/05/1999",
     "Email": "zika@example.com",
     "BrojPasosa": "B7654321",
-    "Rezervacije": []
+    "Rezervacije": [
+      1002,
+      1003
+    ]
   },
   {
     "KorisnickoIme": "ana",

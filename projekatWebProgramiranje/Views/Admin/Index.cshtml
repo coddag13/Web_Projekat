@@ -1,0 +1,31 @@
+﻿@{
+    ViewBag.Title = "Admin – meni";
+    var admin = ViewBag.Admin as string ?? (string)Session["USER"];
+}
+
+<div class="role-hero">
+    <section class="role-intro">
+        <h2>Dobrodošli, @admin</h2>
+        <p>Upravljajte nalozima službenika – kreirajte, ažurirajte i blokirajte korisnike.</p>
+    </section>
+
+    <section class="role-menu">
+        <article class="role-card">
+            <h3>Pregled službenika</h3>
+            <p>Filtrirajte i sortirajte po JMBG, imenu, prezimenu, datumu rođenja i e-pošti.</p>
+            <a href="@Url.Action("Sluzbenici","Admin")">Otvori pregled</a>
+        </article>
+
+        <article class="role-card">
+            <h3>Kreiraj službenika</h3>
+            <p>Dodajte novog službenika uz proveru jedinstvenih polja.</p>
+            <a href="@Url.Action("CreateSluzbenik","Admin")">Kreiraj nalog</a>
+        </article>
+
+        <article class="role-card">
+            <h3>Odjava</h3>
+            <p>Završite sesiju i izađite iz administrativnog panela.</p>
+            <a href="@Url.Action("Logout","Auth")">Odjavi se</a>
+        </article>
+    </section>
+</div>

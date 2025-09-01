@@ -1,20 +1,150 @@
-﻿/* Set padding to keep content from hitting the edges */
-.body-content {
-    margin-top: 15px;
-    padding-left: 15px;
-    padding-right: 15px;
+﻿
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Verdana, sans-serif;
+    background-color: #fdf2e9; 
+    color: #222;
 }
 
-/* Override the default bootstrap behavior where horizontal description lists 
-   will truncate terms that are too long to fit in the left column 
-*/
-.dl-horizontal dt {
-    white-space: normal;
+h1, h2, h3 {
+    margin: 0;
 }
 
-/* Set width on the form input elements since they're 100% wide by default */
-input,
-select,
-textarea {
-    max-width: 280px;
+/*Header*/
+.header {
+    position: relative;
+    width: 100%;
+    background: #7b241c; 
+    overflow: hidden;
+}
+
+.header-img {
+    width: 100%;
+    max-height: 240px;
+    display: block;
+    object-fit: contain; 
+    background: #34140f; 
+}
+
+.header-title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    color: #fdf2e9;
+    text-shadow: 0 1px 2px rgba(0,0,0,.6);
+    background: linear-gradient(to top, rgba(123,36,28,0.65), rgba(123,36,28,0));
+}
+
+    .header-title h1 {
+        font-size: 28px;
+        font-weight: 800;
+    }
+
+    .header-title p {
+        font-size: 14px;
+        opacity: .95;
+    }
+
+/*  Content */
+.content {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 24px;
+}
+
+.content--full {
+    max-width: 1200px;
+    padding-top: 32px;
+}
+
+
+.role-hero {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 24px;
+    min-height: calc(100vh - 240px - 80px); 
+}
+
+.role-intro {
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    border-left: 6px solid #c0392b; 
+}
+
+    .role-intro h2 {
+        color: #c0392b;
+        margin-bottom: 6px;
+    }
+
+.role-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.role-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.10);
+    border: 1px solid rgba(0,0,0,.06);
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+    .role-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px rgba(0,0,0,.14);
+        border-color: rgba(230, 126, 34, .5); 
+    }
+
+    .role-card h3 {
+        margin-bottom: 10px;
+        color: #7b241c; 
+        font-size: 18px;
+    }
+
+    .role-card p {
+        margin: 0 0 14px 0;
+        color: #555;
+        line-height: 1.4;
+    }
+
+    /* Dugme u kartici */
+    .role-card a,
+    .role-card button {
+        display: inline-block;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        font-weight: 700;
+        padding: 10px 14px;
+        border-radius: 8px;
+        background: #c0392b; /* tamnocrvena */
+        color: #fff;
+        transition: background .15s ease, transform .15s ease, box-shadow .15s ease;
+    }
+
+        .role-card a:hover,
+        .role-card button:hover {
+            background: #e67e22; /* narandžasta */
+            transform: translateY(-1px);
+            box-shadow: 0 6px 14px rgba(230, 126, 34, .35);
+        }
+
+
+.footer {
+    background-color: #7b241c; /* tamnobordo */
+    color: #fdf2e9;
+    text-align: center;
+    padding: 14px 10px;
+    margin-top: 40px;
+    font-size: 14px;
 }

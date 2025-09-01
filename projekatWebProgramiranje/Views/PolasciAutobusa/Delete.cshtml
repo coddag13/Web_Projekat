@@ -14,9 +14,9 @@
 
 @using (Html.BeginForm("ConfirmDelete", "PolasciAutobusa", FormMethod.Post))
 {
-    @Html.AntiForgeryToken()
     <input type="hidden" name="id" value="@Model.Id" />
     <button type="submit">Potvrdi brisanje</button>
 }
+
 <p><a href="@Url.Action("Index","PolasciAutobusa")">Odustani</a></p>
 

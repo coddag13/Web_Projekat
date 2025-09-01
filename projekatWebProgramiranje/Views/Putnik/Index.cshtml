@@ -1,11 +1,37 @@
 ﻿@{
-    ViewBag.Title = "Putnik - početna";
+    ViewBag.Title = "Putnik – meni";
+    var user = (string)Session["USER"];
 }
 
-<h2>Dobrodošli, @ViewBag.User!</h2>
+<div class="role-hero">
+    <section class="role-intro">
+        <h2>Dobrodošli, @user</h2>
+        <p>Ovde možete rezervisati kartu i upravljati svojim rezervacijama.</p>
+    </section>
 
-<ul>
-    <li><a href="@Url.Action("Polasci","Putnik")">Pogledaj polaske</a></li>
-    <li><a href="@Url.Action("MyReservations","Rezervacija")">Moje rezervacije</a></li>
-    <li><a href="@Url.Action("Logout","Auth")">Odjavi se</a></li>
-</ul>
+    <section class="role-menu">
+        <article class="role-card">
+            <h3>Rezerviši kartu</h3>
+            <p>Pregledaj dostupne polaske i rezerviši jedno mesto.</p>
+            <a href="@Url.Action("Index","PolasciAutobusa")">Rezerviši</a>
+        </article>
+
+        <article class="role-card">
+            <h3>Moje rezervacije</h3>
+            <p>Pogledaj sve svoje rezervacije (aktivne i otkazane).</p>
+            <a href="@Url.Action("MyReservations","Rezervacija")">Prikaži</a>
+        </article>
+
+        <article class="role-card">
+            <h3>Otkaži rezervaciju</h3>
+            <p>Otkazivanje je moguće najkasnije 24h pre polaska. (Dostupno na listi „Moje rezervacije“.)</p>
+            <a href="@Url.Action("MyReservations","Rezervacija")">Idi na otkazivanje</a>
+        </article>
+
+        <article class="role-card">
+            <h3>Odjava</h3>
+            <p>Završite sesiju i vratite se na prijavu.</p>
+            <a href="@Url.Action("Logout","Auth")">Odjavi se</a>
+        </article>
+    </section>
+</div>

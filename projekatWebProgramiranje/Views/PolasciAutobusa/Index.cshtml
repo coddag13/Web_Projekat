@@ -1,6 +1,7 @@
 ﻿@model IEnumerable<projekatWebProgramiranje.Models.PolazakAutobusa>
 @{
     ViewBag.Title = "Polasci autobusa";
+    var uloga = (string)Session["ULOGA"];
 }
 
 <h2>Dostupni polasci</h2>
@@ -20,11 +21,12 @@
         <th>Mjesto polaska</th>
         <th>Mjesto dolaska</th>
         <th>Slobodna/Ukupno</th>
-        @if ((string)Session["ULOGA"] == "Sluzbenik")
+        @if (uloga == "Sluzbenik" || uloga == "Putnik")
         {
-            <th>Akcije</th>
+            <th>Akcija</th>
         }
     </tr>
+
     @foreach (var p in Model)
     {
         <tr>
@@ -34,22 +36,33 @@
             <td>@p.MjestoPolaska</td>
             <td>@p.MjestoDolaska</td>
             <td>@p.SlobodnaMjesta / @p.BrojMjesta</td>
-            @if ((string)Session["ULOGA"] == "Sluzbenik")
+
+            @if (uloga == "Sluzbenik")
             {
                 <td>
-                    
                     <a href="@Url.Action("Delete","PolasciAutobusa", new { id = p.Id })">Obriši</a>
+                </td>
+            }
+            else if (uloga == "Putnik")
+            {
+                <td>
+                    @if (p.SlobodnaMjesta > 0)
+                    {
+                        using (Html.BeginForm("Create", "Rezervacija", FormMethod.Post))
+                        {
+                            @Html.AntiForgeryToken() @* obavezno jer je akcija [ValidateAntiForgeryToken] *@
+                            <input type="hidden" name="polazakId" value="@p.Id" />
+                            <button type="submit">Rezerviši</button>
+                        }
+                    }
+                    else
+                    {
+                        <span>Nema mesta</span>
+                    }
                 </td>
             }
         </tr>
     }
 </table>
 
-@if ((string)Session["ULOGA"] == "SLuzbenik")
-{
-    <p style="margin-top:10px;">
-        <a href="@Url.Action("Create","PolasciAutobusa")">+ Novi polazak</a>
-    </p>
-}
-
-<p><a href="@Url.Action("Welcome","Home")">Nazad</a></p>
+<button type="button" onclick="history.back()">Nazad</button>

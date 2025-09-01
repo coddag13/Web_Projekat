@@ -1,0 +1,25 @@
+﻿@model projekatWebProgramiranje.Models.Sluzbenik
+@{
+    ViewBag.Title = "Kreiraj službenika";
+}
+
+<h2>Kreiraj službenika</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:red">@ViewBag.Message</p>
+}
+
+<form method="post" action="@Url.Action("CreateSluzbenik","Admin")">
+    <p>Korisničko ime: <input type="text" name="KorisnickoIme" value="@Model.KorisnickoIme" /></p>
+    <p>Šifra: <input type="password" name="Sifra" value="@Model.Sifra" /></p>
+    <p>JMBG: <input type="text" name="Jmbg" value="@Model.Jmbg" /></p>
+    <p>Ime: <input type="text" name="Ime" value="@Model.Ime" /></p>
+    <p>Prezime: <input type="text" name="Prezime" value="@Model.Prezime" /></p>
+    <p>Datum rođenja (dd/MM/yyyy): <input type="text" name="datumRodjenja" /></p>
+    <p>Email: <input type="text" name="Email" value="@Model.Email" /></p>
+    <p>Blokiran: <input type="checkbox" name="Blokiran" value="true" @(Model.Blokiran ? "checked" : "") /></p>
+    <button type="submit">Sačuvaj</button>
+</form>
+
+<button type="button" onclick="history.back()">Nazad</button>

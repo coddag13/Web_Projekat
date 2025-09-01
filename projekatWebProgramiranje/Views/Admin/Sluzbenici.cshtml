@@ -1,0 +1,69 @@
+﻿@model IEnumerable<projekatWebProgramiranje.Models.Sluzbenik>
+@{
+    ViewBag.Title = "Pregled službenika";
+}
+
+<h2>Svi službenici</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:red">@ViewBag.Message</p>
+}
+
+<!-- Filter forma -->
+<form method="get" action="@Url.Action("Sluzbenici","Admin")">
+    <label>JMBG:</label> <input type="text" name="jmbg" value="@Request["jmbg"]" />
+    <label>Ime:</label> <input type="text" name="ime" value="@Request["ime"]" />
+    <label>Prezime:</label> <input type="text" name="prezime" value="@Request["prezime"]" />
+    <label>Email:</label> <input type="text" name="email" value="@Request["email"]" />
+    <label>Sortiraj po:</label>
+    <select name="sortBy">
+        <option value="">(bez)</option>
+        <option value="jmbg">JMBG</option>
+        <option value="ime">Ime</option>
+        <option value="prezime">Prezime</option>
+        <option value="datum">Datum rođenja</option>
+        <option value="email">E-pošta</option>
+    </select>
+    <select name="dir">
+        <option value="asc">Rastuće</option>
+        <option value="desc">Opadajuće</option>
+    </select>
+    <button type="submit">Primeni</button>
+</form>
+
+<p><a href="@Url.Action("CreateSluzbenik","Admin")">+ Kreiraj službenika</a></p>
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+        <th>Korisničko ime</th>
+        <th>JMBG</th>
+        <th>Ime</th>
+        <th>Prezime</th>
+        <th>Datum rođenja</th>
+        <th>Email</th>
+        <th>Blokiran</th>
+        <th>Akcije</th>
+    </tr>
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.KorisnickoIme</td>
+            <td>@s.Jmbg</td>
+            <td>@s.Ime</td>
+            <td>@s.Prezime</td>
+            <td>@s.DatumRodjenja.ToString("dd/MM/yyyy")</td>
+            <td>@s.Email</td>
+            <td>@(s.Blokiran ? "DA" : "NE")</td>
+            <td>
+                <a href="@Url.Action("EditSluzbenik","Admin", new { username = s.KorisnickoIme })">Izmeni</a> |
+                <form method="post" action="@Url.Action(s.Blokiran ? "Odblokiraj" : "Blokiraj", "Admin")" style="display:inline">
+                    <input type="hidden" name="username" value="@s.KorisnickoIme" />
+                    <button type="submit">@((s.Blokiran) ? "Odblokiraj" : "Blokiraj")</button>
+                </form>
+            </td>
+        </tr>
+    }
+</table>
+
+<p><a href="@Url.Action("Index","Admin")">Nazad</a></p>

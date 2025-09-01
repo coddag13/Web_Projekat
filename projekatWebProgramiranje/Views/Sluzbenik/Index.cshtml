@@ -1,20 +1,31 @@
 ﻿@{
-    ViewBag.Title = "Službenik - početna";
-    var user = ViewBag.Username as string;
+    ViewBag.Title = "Službenik – meni";
+    var user = ViewBag.Username as string ?? (string)Session["USER"];
 }
 
-<h2>Dobrodošli, @user</h2>
+<div class="role-hero">
+    <section class="role-intro">
+        <h2>Dobrodošli, @user</h2>
+        <p>Upravljajte polascima i pregledajte rezervacije po polasku.</p>
+    </section>
 
-@if (ViewBag.Message != null)
-{
-    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("greš") || ViewBag.Message.ToString().ToLower().Contains("gres") ? "red" : "green")">
-        @ViewBag.Message
-    </p>
-}
+    <section class="role-menu">
+        <article class="role-card">
+            <h3>Upravljanje polascima</h3>
+            <p>Kreirajte novi polazak ili obrišite postojeći. Aktivne rezervacije se automatski otkazuju pri brisanju.</p>
+            <a href="@Url.Action("Index","PolasciAutobusa")">Otvori polaske</a>
+        </article>
 
-<ul>
-    <li><a href="@Url.Action("Polasci","Sluzbenik")">Upravljanje polascima (kreiraj / obriši)</a></li>
-    <li><a href="@Url.Action("Rezervacije","Sluzbenik")">Pregled rezervacija po polasku</a></li>
-    <li><a href="@Url.Action("Index","Rezervacija")">Rezervacije – modul</a></li>
-    <li><a href="@Url.Action("Logout","Auth")">Odjavi se</a></li>
-</ul>
+        <article class="role-card">
+            <h3>Pregled rezervacija po polasku</h3>
+            <p>Filtrirajte i sortirajte rezervacije po JMBG-u, imenu, prezimenu i statusu.</p>
+            <a href="@Url.Action("Index","Rezervacija")">Otvori pregled</a>
+        </article>
+
+        <article class="role-card">
+            <h3>Odjava</h3>
+            <p>Završite sesiju i izađite iz službeničkog panela.</p>
+            <a href="@Url.Action("Logout","Auth")">Odjavi se</a>
+        </article>
+    </section>
+</div>
