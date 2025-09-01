@@ -1,0 +1,20 @@
+﻿@{
+    ViewBag.Title = "Službenik - početna";
+    var user = ViewBag.Username as string;
+}
+
+<h2>Dobrodošli, @user</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("greš") || ViewBag.Message.ToString().ToLower().Contains("gres") ? "red" : "green")">
+        @ViewBag.Message
+    </p>
+}
+
+<ul>
+    <li><a href="@Url.Action("Polasci","Sluzbenik")">Upravljanje polascima (kreiraj / obriši)</a></li>
+    <li><a href="@Url.Action("Rezervacije","Sluzbenik")">Pregled rezervacija po polasku</a></li>
+    <li><a href="@Url.Action("Index","Rezervacija")">Rezervacije – modul</a></li>
+    <li><a href="@Url.Action("Logout","Auth")">Odjavi se</a></li>
+</ul>

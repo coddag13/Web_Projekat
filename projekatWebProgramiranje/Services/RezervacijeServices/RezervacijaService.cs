@@ -11,6 +11,7 @@ namespace projekatWebProgramiranje.Services.RezervacijeServices
     {
         private readonly RezervacijaRepository _rezRepo;
         private readonly PolazakAutobusaRepository _polRepo;
+        private readonly PutnikRepository _putnikRepo = new PutnikRepository();
 
         public RezervacijaService()
         {
@@ -56,6 +57,9 @@ namespace projekatWebProgramiranje.Services.RezervacijeServices
             };
 
             _rezRepo.Add(nova);
+
+            _putnikRepo.AppendRezervacijaId(putnikKorisnickoIme, nova.Id);
+
             return nova;
         }
 

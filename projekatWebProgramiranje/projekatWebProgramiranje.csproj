@@ -122,9 +122,10 @@
     <Compile Include="App_Start\RouteConfig.cs" />
     <Compile Include="Controllers\AuthController.cs" />
     <Compile Include="Controllers\HomeController.cs" />
-    <Compile Include="Controllers\PolasciController.cs" />
+    <Compile Include="Controllers\PolasciAutobusaController.cs" />
     <Compile Include="Controllers\PutnikController.cs" />
     <Compile Include="Controllers\RezervacijaController.cs" />
+    <Compile Include="Controllers\SluzbenikController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
@@ -208,12 +209,13 @@
     <Content Include="Views\Auth\Register.cshtml" />
     <Content Include="Views\Putnik\Index.cshtml" />
     <Content Include="Views\Putnik\Polasci.cshtml" />
-    <Content Include="Views\Polasci\Index.cshtml" />
-    <Content Include="Views\Polasci\Create.cshtml" />
-    <Content Include="Views\Polasci\Delete.cshtml" />
+    <Content Include="Views\PolasciAutobusa\Index.cshtml" />
+    <Content Include="Views\PolasciAutobusa\Create.cshtml" />
+    <Content Include="Views\PolasciAutobusa\Delete.cshtml" />
     <Content Include="Views\Rezervacija\MyReservations.cshtml" />
     <Content Include="Views\Rezervacija\ByPolazak.cshtml" />
     <Content Include="Views\Rezervacija\Index.cshtml" />
+    <Content Include="Views\Sluzbenik\Index.cshtml" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

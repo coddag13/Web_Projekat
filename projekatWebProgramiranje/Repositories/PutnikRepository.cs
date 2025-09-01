@@ -25,7 +25,11 @@ namespace projekatWebProgramiranje.Repositories
             return JsonConvert.DeserializeObject<List<Putnik>>(json, JsonSettings.DateOnlySettings())
                    ?? new List<Putnik>();
         }
-
+        private void SaveAll(List<Putnik> putnici)
+        {
+            var json = JsonConvert.SerializeObject(putnici, Formatting.Indented, JsonSettings.DateOnlySettings());
+            File.WriteAllText(_filePath, json);
+        }
         public Putnik FindByKorisnickoIme(string username)
         {
             return GetAll().FirstOrDefault(p => p.KorisnickoIme.Equals(username, StringComparison.OrdinalIgnoreCase));
@@ -44,6 +48,35 @@ namespace projekatWebProgramiranje.Repositories
 
             var json = JsonConvert.SerializeObject(putnici, Formatting.Indented, JsonSettings.DateOnlySettings());
             File.WriteAllText(_filePath, json);
+        }
+
+        public void AppendRezervacijaId(string username, int rezervacijaId)
+        {
+            var putnici = GetAll();
+            var p = putnici.FirstOrDefault(x => x.KorisnickoIme.Equals(username, StringComparison.OrdinalIgnoreCase));
+            if (p == null) throw new Exception("Putnik nije pronađen.");
+
+            if (p.Rezervacije == null) p.Rezervacije = new List<int>();
+            if (!p.Rezervacije.Contains(rezervacijaId))
+                p.Rezervacije.Add(rezervacijaId);
+
+            SaveAll(putnici);
+        }
+
+        /// <summary>
+        /// (Opcionalno) Ukloni ID iz spiska — ako želiš da brišeš iz pregleda.
+        /// Po specifikaciji je bolje ostaviti istoriju, pa ovo nije pozivano.
+        /// </summary>
+        public void RemoveRezervacijaId(string username, int rezervacijaId)
+        {
+            var putnici = GetAll();
+            var p = putnici.FirstOrDefault(x => x.KorisnickoIme.Equals(username, StringComparison.OrdinalIgnoreCase));
+            if (p == null) return;
+
+            if (p.Rezervacije != null && p.Rezervacije.Contains(rezervacijaId))
+                p.Rezervacije.Remove(rezervacijaId);
+
+            SaveAll(putnici);
         }
     }
 }

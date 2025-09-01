@@ -69,10 +69,10 @@ namespace projekatWebProgramiranje.Controllers
 
             // ➜ redirect po ulozi:
             if (result.Role == "Admin") return RedirectToAction("Index", "Admin");
-            if (result.Role == "Sluzbenik") return RedirectToAction("Index", "Sluzbenici");
+            if (result.Role == "Sluzbenik") return RedirectToAction("Index", "Sluzbenik");
             /* Putnik */
             return RedirectToAction("Index", "Putnik");
-            // ili: return RedirectToAction("Polasci","Putnik"); ako želiš da prvo vidi listu polazaka
+            
         }
 
         public ActionResult Logout()
