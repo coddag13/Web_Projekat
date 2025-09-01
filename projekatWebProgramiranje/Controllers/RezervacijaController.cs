@@ -29,18 +29,18 @@ namespace projekatWebProgramiranje.Controllers
             ViewBag.Message = TempData["msg"];
             var role = (string)Session["ULOGA"];
 
-            // Službenik: prikaži listu budućih polazaka da izabere jedan za pregled rezervacija
+            
             if (role == "Sluzbenik")
             {
-                var polasci = _polRepo.GetUpcoming(); // PolazakAutobusaRepository
+                var polasci = _polRepo.GetUpcoming(); 
                 return View(polasci);
             }
 
-            // Putnik (i ostali): prikaži landing sa linkovima; model može biti prazna lista
+            
             return View(new List<projekatWebProgramiranje.Models.PolazakAutobusa>());
         }
 
-        // PUTNIK — kreiranje rezervacije (POST)
+     
         [HttpPost]
         [ValidateAntiForgeryToken]
         public ActionResult Create(int polazakId)
@@ -59,7 +59,7 @@ namespace projekatWebProgramiranje.Controllers
             return RedirectToAction("Polasci", "Putnik");
         }
 
-        // PUTNIK — otkazivanje rezervacije (POST)
+       
         [HttpPost]
         [ValidateAntiForgeryToken]
         public ActionResult Cancel(int rezervacijaId)
@@ -79,7 +79,7 @@ namespace projekatWebProgramiranje.Controllers
             return RedirectToAction("MyReservations");
         }
 
-        // PUTNIK — pregled sopstvenih rezervacija + filter/sort (za ocenu 7)
+        
         public ActionResult MyReservations(string polazak = null, string dolazak = null,
                                            string sortBy = null, string dir = "asc")
         {
@@ -135,7 +135,7 @@ namespace projekatWebProgramiranje.Controllers
             return View(vm); // Views/Rezervacija/MyReservations.cshtml
         }
 
-        // SLUŽBENIK — pregled AKTIVNIH rezervacija za dati polazak + filter/sort (za ocenu 7)
+        
         public ActionResult ByPolazak(int id, string jmbg = null, string ime = null, string prezime = null,
                                       string status = null, string sortBy = null, string dir = "asc")
         {
@@ -149,11 +149,11 @@ namespace projekatWebProgramiranje.Controllers
             }
 
             var sve = _rezRepo.GetByPolazak(id);
-            // po specifikaciji: službenik gleda AKTIVNE rezervacije; ako želiš sve, ukloni ovaj filter:
+            
             if (string.IsNullOrWhiteSpace(status))
                 sve = sve.Where(r => r.Status == StatusRezervacije.Aktivna).ToList();
 
-            // spoji sa putnikom
+            
             var putnici = _putnikRepo.GetAll().ToDictionary(p => p.KorisnickoIme, p => p);
 
             var list = new List<SluzbenikRezervacijaVM>();

@@ -22,21 +22,21 @@ namespace projekatWebProgramiranje.Controllers
             return View(); // Views/Sluzbenik/Index.cshtml
         }
 
-        // Prečica: lista budućih polazaka (kreiranje/brisanje radi se ovde)
+     
         public ActionResult Polasci()
         {
             if (!IsSluzbenik()) return RedirectToAction("Index", "Auth");
             return RedirectToAction("Index", "PolasciAutobusa");
         }
 
-        // Prečica: modul za rezervacije (službenik bira polazak pa gleda rezervacije)
+     
         public ActionResult Rezervacije()
         {
             if (!IsSluzbenik()) return RedirectToAction("Index", "Auth");
             return RedirectToAction("Index", "Rezervacija");
         }
 
-        // Prečica: direktno na pregled rezervacija za konkretan polazak
+        
         public ActionResult RezervacijeZaPolazak(int id)
         {
             if (!IsSluzbenik()) return RedirectToAction("Index", "Auth");

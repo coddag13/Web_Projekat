@@ -63,10 +63,7 @@ namespace projekatWebProgramiranje.Repositories
             SaveAll(putnici);
         }
 
-        /// <summary>
-        /// (Opcionalno) Ukloni ID iz spiska — ako želiš da brišeš iz pregleda.
-        /// Po specifikaciji je bolje ostaviti istoriju, pa ovo nije pozivano.
-        /// </summary>
+        
         public void RemoveRezervacijaId(string username, int rezervacijaId)
         {
             var putnici = GetAll();

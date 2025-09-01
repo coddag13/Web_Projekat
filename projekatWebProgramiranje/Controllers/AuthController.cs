@@ -43,7 +43,7 @@ namespace projekatWebProgramiranje.Controllers
                 return View();
             }
 
-            // nakon registracije odmah setujemo sesiju
+            
             Session["USER"] = result.RegisteredUsername;
             Session["ULOGA"] = "Putnik";
 
@@ -60,14 +60,13 @@ namespace projekatWebProgramiranje.Controllers
             if (!result.Success)
             {
                 ViewBag.Message = result.Message;
-                return View("Index"); // ostaje na loginu sa porukom
+                return View("Index"); 
             }
 
-            // setuj sesiju za ostatak aplikacije
             Session["USER"] = result.Username;
             Session["ULOGA"] = result.Role;
 
-            // ➜ redirect po ulozi:
+            
             if (result.Role == "Admin") return RedirectToAction("Index", "Admin");
             if (result.Role == "Sluzbenik") return RedirectToAction("Index", "Sluzbenik");
             /* Putnik */

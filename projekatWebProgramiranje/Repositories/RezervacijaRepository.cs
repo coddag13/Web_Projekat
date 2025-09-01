@@ -30,7 +30,7 @@ namespace projekatWebProgramiranje.Repositories
                     return new List<Rezervacija>();
 
                 var json = File.ReadAllText(_filePath);
-                // ⬇⬇ ključna izmena: koristimo centralizovane settings (dd/MM/yyyy HH:mm + enum kao string)
+               
                 return JsonConvert.DeserializeObject<List<Rezervacija>>(json, JsonSettings.DateTimeSettings())
                        ?? new List<Rezervacija>();
             }
@@ -38,7 +38,7 @@ namespace projekatWebProgramiranje.Repositories
             // Sačuvaj sve
             private void SaveAll(List<Rezervacija> lista)
             {
-                // ⬇⬇ ključna izmena: pišemo nazad u istom formatu
+               
                 var json = JsonConvert.SerializeObject(lista, Formatting.Indented, JsonSettings.DateTimeSettings());
                 File.WriteAllText(_filePath, json);
             }
@@ -84,7 +84,7 @@ namespace projekatWebProgramiranje.Repositories
                     throw new Exception("Rezervacija nije pronađena.");
 
                 stara.Status = izmena.Status;
-                stara.DatumKreiranja = izmena.DatumKreiranja; // ostavljeno radi fleksibilnosti
+                stara.DatumKreiranja = izmena.DatumKreiranja; 
 
                 SaveAll(lista);
             }

@@ -81,11 +81,11 @@ namespace projekatWebProgramiranje.Controllers
 
             try
             {
-                // 1) Automatski otkaži sve AKTIVNE rezervacije za ovaj polazak (specifikacija)
+                
                 var rezService = new RezervacijaService();
                 rezService.OtkaziSveZaPolazak(id);
 
-                // 2) Zatim fizički obriši polazak
+                
                 _repo.Delete(id);
 
                 TempData["msg"] = $"Polazak #{id} je obrisan. Sve aktivne rezervacije su automatski otkazane.";
