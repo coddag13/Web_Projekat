@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1000,
+    "PutnikKorisnickoIme": "mika",
+    "PolazakId": 3,
+    "Status": "Aktivna",
+    "DatumKreiranja": "01/09/2025 02:39"
+  },
+  {
+    "Id": 1001,
+    "PutnikKorisnickoIme": "mika",
+    "PolazakId": 1,
+    "Status": "Aktivna",
+    "DatumKreiranja": "01/09/2025 02:39"
+  }
+]

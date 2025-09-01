@@ -1,0 +1,25 @@
+﻿@{
+    ViewBag.Title = "Registracija";
+}
+
+<h2>Registracija putnika</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:red">@ViewBag.Message</p>
+}
+
+@using (Html.BeginForm("Register", "Auth", FormMethod.Post))
+{
+    <p>Korisničko ime: <input type="text" name="korisnickoIme" /></p>
+    <p>Lozinka: <input type="password" name="sifra" /></p>
+    <p>JMBG: <input type="text" name="jmbg" /></p>
+    <p>Ime: <input type="text" name="ime" /></p>
+    <p>Prezime: <input type="text" name="prezime" /></p>
+    <p>Datum rođenja (dd/MM/yyyy): <input type="text" name="datumRodjenja" /></p>
+    <p>Email: <input type="text" name="email" /></p>
+    <p>Broj pasoša: <input type="text" name="brojPasosa" /></p>
+    <input type="submit" value="Registruj se" />
+}
+
+<p>Već imate nalog? <a href="@Url.Action("Index", "Auth")">Prijavite se</a></p>

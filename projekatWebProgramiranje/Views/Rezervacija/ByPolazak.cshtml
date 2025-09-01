@@ -1,0 +1,56 @@
+﻿@model IEnumerable<projekatWebProgramiranje.Models.ViewModels.SluzbenikRezervacijaVM>
+@{
+    ViewBag.Title = "Rezervacije za polazak";
+    var polazakOpis = ViewBag.PolazakOpis as string;
+    var polazakId = (int)ViewBag.PolazakId;
+}
+
+<h2>@polazakOpis</h2>
+
+<form method="get" action="@Url.Action("ByPolazak","Rezervacija")">
+    <input type="hidden" name="id" value="@polazakId" />
+    <label>JMBG:</label> <input type="text" name="jmbg" />
+    <label>Ime:</label> <input type="text" name="ime" />
+    <label>Prezime:</label> <input type="text" name="prezime" />
+    <label>Status:</label>
+    <select name="status">
+        <option value="">(samo aktivne)</option>
+        <option value="Aktivna">Aktivna</option>
+        <option value="Otkazana">Otkazana</option>
+    </select>
+    <label>Sortiraj po:</label>
+    <select name="sortBy">
+        <option value="Jmbg">JMBG</option>
+        <option value="Ime">Ime</option>
+        <option value="Prezime">Prezime</option>
+        <option value="Status">Status</option>
+    </select>
+    <select name="dir">
+        <option value="asc">Rastuće</option>
+        <option value="desc">Opadajuće</option>
+    </select>
+    <button type="submit">Primijeni</button>
+</form>
+
+<table border="1" cellpadding="6" cellspacing="0" style="margin-top:10px">
+    <tr>
+        <th>#</th>
+        <th>JMBG</th>
+        <th>Ime</th>
+        <th>Prezime</th>
+        <th>Status</th>
+    </tr>
+    @foreach (var r in Model)
+    {
+        <tr>
+            <td>@r.RezervacijaId</td>
+            <td>@r.Jmbg</td>
+            <td>@r.Ime</td>
+            <td>@r.Prezime</td>
+            <td>@r.Status</td>
+        </tr>
+    }
+</table>
+
+<p><a href="@Url.Action("Index","PolasciAutobusa")">Nazad na polaske</a></p>
+

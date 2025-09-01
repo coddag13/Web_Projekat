@@ -1,0 +1,11 @@
+﻿@{
+    ViewBag.Title = "Putnik - početna";
+}
+
+<h2>Dobrodošli, @ViewBag.User!</h2>
+
+<ul>
+    <li><a href="@Url.Action("Polasci","Putnik")">Pogledaj polaske</a></li>
+    <li><a href="@Url.Action("MyReservations","Rezervacija")">Moje rezervacije</a></li>
+    <li><a href="@Url.Action("Logout","Auth")">Odjavi se</a></li>
+</ul>

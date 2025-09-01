@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "DatumVrijemePolaska": "10/09/2025 08:00",
+    "OcekivaniDolazak": "10/09/2025 12:30",
+    "MjestoPolaska": "Novi Sad, Bulevar Oslobodjenja 1",
+    "MjestoDolaska": "Beograd, Kneza Milosa 10",
+    "BrojMjesta": 50,
+    "SlobodnaMjesta": 49
+  },
+  {
+    "Id": 2,
+    "DatumVrijemePolaska": "11/09/2025 14:15",
+    "OcekivaniDolazak": "11/09/2025 18:00",
+    "MjestoPolaska": "Subotica, Trg Slobode 5",
+    "MjestoDolaska": "Novi Sad, Bulevar Evrope 45",
+    "BrojMjesta": 40,
+    "SlobodnaMjesta": 40
+  },
+  {
+    "Id": 3,
+    "DatumVrijemePolaska": "12/09/2025 07:00",
+    "OcekivaniDolazak": "12/09/2025 09:30",
+    "MjestoPolaska": "Nis, Vozda Karadjordja 12",
+    "MjestoDolaska": "Kragujevac, Kralja Petra I 20",
+    "BrojMjesta": 45,
+    "SlobodnaMjesta": 44
+  },
+  {
+    "Id": 4,
+    "DatumVrijemePolaska": "13/09/2025 16:30",
+    "OcekivaniDolazak": "13/09/2025 20:45",
+    "MjestoPolaska": "Zrenjanin, Gimnazijska 2",
+    "MjestoDolaska": "Beograd, Autobuska stanica",
+    "BrojMjesta": 55,
+    "SlobodnaMjesta": 55
+  },
+  {
+    "Id": 5,
+    "DatumVrijemePolaska": "14/09/2025 06:45",
+    "OcekivaniDolazak": "14/09/2025 11:00",
+    "MjestoPolaska": "Uzice, Trg Partizana 1",
+    "MjestoDolaska": "Beograd, Kneza Milosa 10",
+    "BrojMjesta": 60,
+    "SlobodnaMjesta": 60
+  }
+]

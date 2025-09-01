@@ -1,0 +1,23 @@
+﻿@model projekatWebProgramiranje.Models.PolazakAutobusa
+@{
+    ViewBag.Title = "Novi polazak";
+}
+
+<h2>Kreiraj polazak</h2>
+
+@if (ViewBag.Message != null)
+{<p style="color:red">@ViewBag.Message</p>}
+
+@using (Html.BeginForm("Create", "PolasciAutobusa", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    <p>ID: @Html.TextBoxFor(m => m.Id)</p>
+    <p>Datum/Vrijeme polaska (dd/MM/yyyy HH:mm): <input type="text" name="datumPolaska" value="" /></p>
+    <p>Očekivani dolazak (dd/MM/yyyy HH:mm): <input type="text" name="ocekivaniDolazak" value="" /></p>
+    <p>Mjesto polaska: @Html.TextBoxFor(m => m.MjestoPolaska)</p>
+    <p>Mjesto dolaska: @Html.TextBoxFor(m => m.MjestoDolaska)</p>
+    <p>Broj mjesta: @Html.TextBoxFor(m => m.BrojMjesta)</p>
+    <p>Slobodna mjesta: @Html.TextBoxFor(m => m.SlobodnaMjesta)</p>
+    <button type="submit">Sačuvaj</button>
+}
+<p><a href="@Url.Action("Index","PolasciAutobusa")">Otkaži</a></p>

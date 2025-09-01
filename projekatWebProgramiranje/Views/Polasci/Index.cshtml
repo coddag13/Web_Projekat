@@ -1,0 +1,55 @@
+﻿@model IEnumerable<projekatWebProgramiranje.Models.PolazakAutobusa>
+@{
+    ViewBag.Title = "Polasci autobusa";
+}
+
+<h2>Dostupni polasci</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("kreiran") || ViewBag.Message.ToString().ToLower().Contains("ažuriran") || ViewBag.Message.ToString().ToLower().Contains("obrisan") ? "green" : "red")">
+        @ViewBag.Message
+    </p>
+}
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+        <th>ID</th>
+        <th>Datum/Vrijeme polaska</th>
+        <th>Očekivani dolazak</th>
+        <th>Mjesto polaska</th>
+        <th>Mjesto dolaska</th>
+        <th>Slobodna/Ukupno</th>
+        @if ((string)Session["ULOGA"] == "Sluzbenik")
+        {
+            <th>Akcije</th>
+        }
+    </tr>
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Id</td>
+            <td>@p.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
+            <td>@p.OcekivaniDolazak.ToString("dd/MM/yyyy HH:mm")</td>
+            <td>@p.MjestoPolaska</td>
+            <td>@p.MjestoDolaska</td>
+            <td>@p.SlobodnaMjesta / @p.BrojMjesta</td>
+            @if ((string)Session["ULOGA"] == "Sluzbenik")
+            {
+                <td>
+                    
+                    <a href="@Url.Action("Delete","PolasciAutobusa", new { id = p.Id })">Obriši</a>
+                </td>
+            }
+        </tr>
+    }
+</table>
+
+@if ((string)Session["ULOGA"] == "SLuzbenik")
+{
+    <p style="margin-top:10px;">
+        <a href="@Url.Action("Create","PolasciAutobusa")">+ Novi polazak</a>
+    </p>
+}
+
+<p><a href="@Url.Action("Welcome","Home")">Nazad</a></p>

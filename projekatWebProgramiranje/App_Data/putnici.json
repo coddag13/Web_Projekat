@@ -1,0 +1,58 @@
+[
+  {
+    "KorisnickoIme": "mika",
+    "Sifra": "mika123",
+    "Jmbg": "1234567890123",
+    "Ime": "Mika",
+    "Prezime": "Mikic",
+    "DatumRodjenja": "01/01/2000",
+    "Email": "mika@example.com",
+    "BrojPasosa": "A1234567",
+    "Rezervacije": []
+  },
+  {
+    "KorisnickoIme": "zika",
+    "Sifra": "zika123",
+    "Jmbg": "2234567890123",
+    "Ime": "Zika",
+    "Prezime": "Zikic",
+    "DatumRodjenja": "12/05/1999",
+    "Email": "zika@example.com",
+    "BrojPasosa": "B7654321",
+    "Rezervacije": []
+  },
+  {
+    "KorisnickoIme": "ana",
+    "Sifra": "ana123",
+    "Jmbg": "3234567890123",
+    "Ime": "Ana",
+    "Prezime": "Anic",
+    "DatumRodjenja": "15/03/2001",
+    "Email": "ana@example.com",
+    "BrojPasosa": "C1122334",
+    "Rezervacije": []
+  },
+  {
+    "KorisnickoIme": "marko",
+    "Sifra": "marko123",
+    "Jmbg": "4234567890123",
+    "Ime": "Marko",
+    "Prezime": "Markovic",
+    "DatumRodjenja": "22/07/1998",
+    "Email": "marko@example.com",
+    "BrojPasosa": "D5566778",
+    "Rezervacije": []
+  },
+  {
+    "KorisnickoIme": "ivana",
+    "Sifra": "ivana123",
+    "Jmbg": "5234567890123",
+    "Ime": "Ivana",
+    "Prezime": "Ivanovic",
+    "DatumRodjenja": "10/11/2002",
+    "Email": "ivana@example.com",
+    "BrojPasosa": "E9988776",
+    "Rezervacije": []
+  }
+  
+]

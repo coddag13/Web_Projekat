@@ -1,0 +1,20 @@
+﻿@{
+    ViewBag.Title = "Prijava";
+}
+
+<h2>Prijava</h2>
+
+@if (ViewBag.Message != null)
+{
+    <p style="color:red">@ViewBag.Message</p>
+}
+
+@using (Html.BeginForm("Login", "Auth", FormMethod.Post))
+{
+    <p>Korisničko ime: <input type="text" name="username" /></p>
+    <p>Lozinka: <input type="password" name="password" /></p>
+    <input type="submit" value="Prijavi se" />
+}
+
+<p>Nemate nalog? <a href="@Url.Action("Register", "Auth")">Registrujte se ovde</a></p>
+

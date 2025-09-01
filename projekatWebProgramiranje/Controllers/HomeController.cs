@@ -8,21 +8,22 @@ namespace projekatWebProgramiranje.Controllers
 {
     public class HomeController : Controller
     {
+        
         public ActionResult Index()
         {
-            return View();
+            return RedirectToAction("Index", "Auth");
         }
 
-        public ActionResult About()
+        
+        public ActionResult Welcome()
         {
-            ViewBag.Message = "Your application description page.";
+            ViewBag.User = Session["USER"];
+            ViewBag.Role = Session["ULOGA"];
 
-            return View();
-        }
-
-        public ActionResult Contact()
-        {
-            ViewBag.Message = "Your contact page.";
+            if (ViewBag.User == null)
+            {
+                return RedirectToAction("Index", "Auth");
+            }
 
             return View();
         }

@@ -1,0 +1,22 @@
+﻿@model projekatWebProgramiranje.Models.PolazakAutobusa
+@{
+    ViewBag.Title = "Brisanje polaska";
+}
+
+<h2>Obriši polazak #@Model.Id</h2>
+
+<p>Da li si siguran da želiš da obrišeš ovaj polazak?</p>
+
+<ul>
+    <li>Polazak: @Model.MjestoPolaska → @Model.MjestoDolaska</li>
+    <li>Vrijeme: @Model.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</li>
+</ul>
+
+@using (Html.BeginForm("ConfirmDelete", "PolasciAutobusa", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit">Potvrdi brisanje</button>
+}
+<p><a href="@Url.Action("Index","PolasciAutobusa")">Odustani</a></p>
+
