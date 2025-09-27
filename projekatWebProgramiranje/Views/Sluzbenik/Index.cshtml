@@ -6,26 +6,26 @@
 <div class="role-hero">
     <section class="role-intro">
         <h2>Dobrodošli, @user</h2>
-        <p>Upravljajte polascima i pregledajte rezervacije po polasku.</p>
+        <p>Upravljajte polascima, pregledajte rezervacije i upravljajte sistemom.</p>
     </section>
 
-    <section class="role-menu">
-        <article class="role-card">
+    <section class="role-menu" style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:20px;">
+        <article class="role-card" style="flex:1 1 250px; border:1px solid #ccc; border-radius:10px; padding:20px; text-align:center; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
             <h3>Upravljanje polascima</h3>
-            <p>Kreirajte novi polazak ili obrišite postojeći. Aktivne rezervacije se automatski otkazuju pri brisanju.</p>
-            <a href="@Url.Action("Index","PolasciAutobusa")">Otvori polaske</a>
+            <p>Kreirajte nove polaske ili obrišite postojeće. Aktivne rezervacije se automatski otkazuju pri brisanju.</p>
+            <a href="@Url.Action("Index","PolasciAutobusa")" class="btn btn-primary">Otvori polaske</a>
         </article>
 
-        <article class="role-card">
-            <h3>Pregled rezervacija po polasku</h3>
+        <article class="role-card" style="flex:1 1 250px; border:1px solid #ccc; border-radius:10px; padding:20px; text-align:center; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+            <h3>Pregled rezervacija</h3>
             <p>Filtrirajte i sortirajte rezervacije po JMBG-u, imenu, prezimenu i statusu.</p>
-            <a href="@Url.Action("Index","Rezervacija")">Otvori pregled</a>
+            <a href="@Url.Action("Index","Rezervacija")" class="btn btn-secondary">Otvori pregled</a>
         </article>
 
-        <article class="role-card">
+        <article class="role-card" style="flex:1 1 250px; border:1px solid #ccc; border-radius:10px; padding:20px; text-align:center; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
             <h3>Odjava</h3>
             <p>Završite sesiju i izađite iz službeničkog panela.</p>
-            <a href="@Url.Action("Logout","Auth")">Odjavi se</a>
+            <a href="@Url.Action("Logout","Auth")" class="btn btn-danger">Odjavi se</a>
         </article>
     </section>
 </div>

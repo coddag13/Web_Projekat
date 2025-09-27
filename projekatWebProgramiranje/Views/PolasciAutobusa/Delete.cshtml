@@ -1,22 +1,37 @@
 ﻿@model projekatWebProgramiranje.Models.PolazakAutobusa
 @{
     ViewBag.Title = "Brisanje polaska";
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
 <h2>Obriši polazak #@Model.Id</h2>
 
-<p>Da li si siguran da želiš da obrišeš ovaj polazak?</p>
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-danger">@ViewBag.Message</div>
+}
 
-<ul>
-    <li>Polazak: @Model.MjestoPolaska → @Model.MjestoDolaska</li>
-    <li>Vrijeme: @Model.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</li>
+<p class="text-danger fw-bold">
+    Da li si siguran da želiš da obrišeš ovaj polazak?
+    Postojeće aktivne rezervacije će biti automatski otkazane.
+</p>
+
+<ul class="list-group mb-3">
+    <li class="list-group-item">
+        <b>Relacija:</b> @Model.MjestoPolaska → @Model.MjestoDolaska
+    </li>
+    <li class="list-group-item">
+        <b>Vrijeme:</b> @Model.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")
+    </li>
 </ul>
 
 @using (Html.BeginForm("ConfirmDelete", "PolasciAutobusa", FormMethod.Post))
 {
+    @Html.AntiForgeryToken()
     <input type="hidden" name="id" value="@Model.Id" />
-    <button type="submit">Potvrdi brisanje</button>
+    <button type="submit" class="btn btn-danger me-2">Potvrdi brisanje</button>
+    <a class="btn btn-danger btn-sm"
+       href="@Url.Action("Index","PolasciAutobusa")">
+        Nazad
+    </a>
 }
-
-<p><a href="@Url.Action("Index","PolasciAutobusa")">Odustani</a></p>
-

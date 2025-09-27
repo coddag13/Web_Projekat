@@ -59,17 +59,22 @@ namespace projekatWebProgramiranje.Controllers
         }
 
         // GET: /PolasciAutobusa/Delete/5  (samo SLUŽBENIK) — prikaz potvrde
-        public ActionResult Delete(int id)
+        public ActionResult Delete(int? id)
         {
-            if (!IsSluzbenik()) return RedirectToAction("Index", "Auth");
+            if (id == null)
+            {
+                TempData["msg"] = "Nije prosleđen ID polaska.";
+                return RedirectToAction("Index");
+            }
 
-            var p = _repo.GetById(id);
+            var p = _repo.GetById(id.Value);
             if (p == null)
             {
                 TempData["msg"] = "Polazak nije pronađen.";
                 return RedirectToAction("Index");
             }
-            return View(p); // Views/PolasciAutobusa/Delete.cshtml
+
+            return View(p);
         }
 
         // POST: /PolasciAutobusa/ConfirmDelete/5  (samo SLUŽBENIK)

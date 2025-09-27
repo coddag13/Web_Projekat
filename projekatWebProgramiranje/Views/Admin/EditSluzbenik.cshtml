@@ -1,27 +1,62 @@
 ﻿@model projekatWebProgramiranje.Models.Sluzbenik
 @{
     ViewBag.Title = "Izmena službenika";
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<h2>Izmeni službenika – @Model.KorisnickoIme</h2>
+<h2>Izmena službenika – @Model.KorisnickoIme</h2>
 
 @if (ViewBag.Message != null)
 {
-    <p style="color:red">@ViewBag.Message</p>
+    <div class="alert alert-danger">@ViewBag.Message</div>
 }
 
-<form method="post" action="@Url.Action("EditSluzbenik","Admin")">
-    <input type="hidden" name="korisnickoIme" value="@Model.KorisnickoIme" />
+@using (Html.BeginForm("EditSluzbenik", "Admin", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.KorisnickoIme)
 
-    <p>Korisničko ime: <input type="text" value="@Model.KorisnickoIme" disabled /></p>
-    <p>JMBG: <input type="text" value="@Model.Jmbg" disabled /></p>
-    <p>Šifra: <input type="password" name="sifra" value="@Model.Sifra" /></p>
-    <p>Ime: <input type="text" name="ime" value="@Model.Ime" /></p>
-    <p>Prezime: <input type="text" name="prezime" value="@Model.Prezime" /></p>
-    <p>Datum rođenja (dd/MM/yyyy): <input type="text" name="datumRodjenja" value="@Model.DatumRodjenja.ToString("dd/MM/yyyy")" /></p>
-    <p>Email: <input type="text" name="email" value="@Model.Email" /></p>
+    <div class="form-group">
+        <label>Korisničko ime:</label>
+        <input type="text" value="@Model.KorisnickoIme" class="form-control" disabled />
+    </div>
 
-    <button type="submit">Sačuvaj</button>
-</form>
+    <div class="form-group">
+        <label>JMBG:</label>
+        <input type="text" value="@Model.Jmbg" class="form-control" disabled />
+    </div>
 
-<p><a href="@Url.Action("Sluzbenici","Admin")">Nazad</a></p>
+    <div class="form-group">
+        <label>Šifra:</label>
+        @Html.PasswordFor(m => m.Sifra, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label>Ime:</label>
+        @Html.TextBoxFor(m => m.Ime, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label>Prezime:</label>
+        @Html.TextBoxFor(m => m.Prezime, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label>Datum rođenja (dd/MM/yyyy):</label>
+        <input type="text" name="datumRodjenja" value="@Model.DatumRodjenja.ToString("dd/MM/yyyy")" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Email:</label>
+        @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+    </div>
+
+    <div class="form-group form-check">
+        <label>
+            @Html.CheckBoxFor(m => m.Blokiran) Blokiran
+        </label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sačuvaj</button>
+    <a href="@Url.Action("Sluzbenici","Admin")" class="btn btn-secondary">Nazad</a>
+}

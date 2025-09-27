@@ -1,25 +1,58 @@
-﻿@{
+﻿@model projekatWebProgramiranje.Models.Putnik
+@{
     ViewBag.Title = "Registracija";
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<h2>Registracija putnika</h2>
+<div class="auth-wrap">
+    <div class="auth-card">
+        <h2>Registracija</h2>
+        <p class="auth-sub">Popunite podatke da kreirate novi nalog.</p>
 
-@if (ViewBag.Message != null)
-{
-    <p style="color:red">@ViewBag.Message</p>
-}
+        @if (ViewBag.Message != null)
+        {
+            <div class="auth-msg auth-msg--error">@ViewBag.Message</div>
+        }
 
-@using (Html.BeginForm("Register", "Auth", FormMethod.Post))
-{
-    <p>Korisničko ime: <input type="text" name="korisnickoIme" /></p>
-    <p>Lozinka: <input type="password" name="sifra" /></p>
-    <p>JMBG: <input type="text" name="jmbg" /></p>
-    <p>Ime: <input type="text" name="ime" /></p>
-    <p>Prezime: <input type="text" name="prezime" /></p>
-    <p>Datum rođenja (dd/MM/yyyy): <input type="text" name="datumRodjenja" /></p>
-    <p>Email: <input type="text" name="email" /></p>
-    <p>Broj pasoša: <input type="text" name="brojPasosa" /></p>
-    <input type="submit" value="Registruj se" />
-}
+        @using (Html.BeginForm("Register", "Auth", FormMethod.Post, new { @class = "auth-form" }))
+        {
+            @Html.AntiForgeryToken()
 
-<p>Već imate nalog? <a href="@Url.Action("Index", "Auth")">Prijavite se</a></p>
+            <label>Korisničko ime:</label>
+            @Html.TextBoxFor(m => m.KorisnickoIme)
+
+            <label>Šifra:</label>
+            @Html.PasswordFor(m => m.Sifra)
+
+            <label>JMBG (13 cifara):</label>
+            @Html.TextBoxFor(m => m.Jmbg)
+
+            <div class="auth-grid">
+                <div>
+                    <label>Ime:</label>
+                    @Html.TextBoxFor(m => m.Ime)
+                </div>
+                <div>
+                    <label>Prezime:</label>
+                    @Html.TextBoxFor(m => m.Prezime)
+                </div>
+            </div>
+
+            <label>Datum rođenja (dd/MM/yyyy):</label>
+            <input type="text" name="DatumRodjenja" placeholder="dd/MM/yyyy" />
+
+            <label>E-pošta:</label>
+            @Html.TextBoxFor(m => m.Email)
+
+            <label>Broj pasoša:</label>
+            @Html.TextBoxFor(m => m.BrojPasosa)
+
+            <button type="submit" class="auth-btn">Registruj se</button>
+        }
+
+        <div class="auth-alt">
+            Već imaš nalog?
+            <a href="@Url.Action("Index", "Auth")">Prijavi se</a>
+        </div>
+    </div>
+</div>

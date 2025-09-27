@@ -2,26 +2,29 @@
 <html>
 <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>@ViewBag.Title - Autoprevoznik Danilo</title>
-    <link rel="stylesheet" type="text/css" href="~/Content/Site.css" />
+    <link rel="stylesheet" href="~/Content/Site.css" />
 </head>
 <body>
-    
-    <header class="header">
-        <img src="~/Content/images/bus.jpg" alt="Autobus" class="header-img" />
+    <!-- HEADER: ceo autobus vidljiv -->
+    <header class="hero">
+        <div class="hero__bg"></div>
         <div class="header-title">
             <h1>Autoprevoznik Danilo</h1>
             <p>Sigurna i udobna putovanja</p>
         </div>
     </header>
 
-    
+    <!-- SADRŽAJ STRANICE (svaka uloga ima svoj Index sa „pločicama“) -->
     <main class="content content--full">
         @RenderBody()
     </main>
 
     <footer class="footer">
-        <p>© 2025 Autoprevoznik Danilo</p>
+        <p>© @DateTime.Now.Year Autoprevoznik Danilo</p>
     </footer>
+
+    @RenderSection("Scripts", required: false)
 </body>
 </html>

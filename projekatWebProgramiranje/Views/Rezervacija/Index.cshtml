@@ -1,67 +1,38 @@
 ﻿@model IEnumerable<projekatWebProgramiranje.Models.PolazakAutobusa>
 @{
     ViewBag.Title = "Rezervacije";
-    var role = (string)Session["ULOGA"];
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
 <h2>Rezervacije</h2>
+<h3>Izaberi polazak za pregled rezervacija</h3>
 
-@if (ViewBag.Message != null)
-{
-    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("greš") || ViewBag.Message.ToString().ToLower().Contains("gres") ? "red" : "green")">
-        @ViewBag.Message
-    </p>
-}
+<table class="table">
+    <tr>
+        <th>ID</th>
+        <th>Datum/Vrijeme polaska</th>
+        <th>Očekivani dolazak</th>
+        <th>Mjesto polaska</th>
+        <th>Mjesto dolaska</th>
+        <th>Akcija</th>
+    </tr>
 
-@if (role == "Putnik")
-{
-    <ul>
-        <li><a href="@Url.Action("Polasci","Putnik")">Pogledaj polaske i rezerviši</a></li>
-        <li><a href="@Url.Action("MyReservations","Rezervacija")">Moje rezervacije</a></li>
-    </ul>
-    <p><a href="@Url.Action("Index","Putnik")">Nazad</a></p>
-}
-else if (role == "Sluzbenik")
-{
-    <h3>Izaberi polazak za pregled rezervacija</h3>
-
-    if (Model == null || !Model.Any())
+    @foreach (var p in Model)
     {
-        <p>Nema budućih polazaka.</p>
+        <tr>
+            <td>@p.Id</td>
+            <td>@p.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
+            <td>@p.OcekivaniDolazak.ToString("dd/MM/yyyy HH:mm")</td>
+            <td>@p.MjestoPolaska</td>
+            <td>@p.MjestoDolaska</td>
+            <td>
+                <a class="btn btn-primary btn-sm"
+                   href="@Url.Action("ByPolazak","Rezervacija", new { id = p.Id })">
+                    Pregled rezervacija
+                </a>
+            </td>
+        </tr>
     }
-    else
-    {
-        <table border="1" cellpadding="6" cellspacing="0">
-            <tr>
-                <th>ID</th>
-                <th>Datum/Vrijeme polaska</th>
-                <th>Očekivani dolazak</th>
-                <th>Mjesto polaska</th>
-                <th>Mjesto dolaska</th>
-                <th>Akcija</th>
-            </tr>
-            @foreach (var p in Model)
-            {
-                <tr>
-                    <td>@p.Id</td>
-                    <td>@p.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
-                    <td>@p.OcekivaniDolazak.ToString("dd/MM/yyyy HH:mm")</td>
-                    <td>@p.MjestoPolaska</td>
-                    <td>@p.MjestoDolaska</td>
-                    <td>
-                        <a href="@Url.Action("ByPolazak","Rezervacija", new { id = p.Id })">
-                            Pregled rezervacija
-                        </a>
-                    </td>
-                </tr>
-            }
-        </table>
-    }
+</table>
 
-    <p><a href="@Url.Action("Index","Sluzbenik")">Nazad na meni sluzbenika</a></p>
-}
-else
-{
-    <p>Nemate ovlašćenja za modul rezervacija.</p>
-    <p><a href="@Url.Action("Index","Auth")">Prijava</a></p>
-}
+<a href="@Url.Action("Index","Sluzbenik")" class="btn btn-secondary">Nazad na meni službenika</a>

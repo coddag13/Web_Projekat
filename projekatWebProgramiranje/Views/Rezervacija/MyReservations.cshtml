@@ -1,73 +1,88 @@
 ﻿@model IEnumerable<projekatWebProgramiranje.Models.ViewModels.PrikazRezervacije>
 @{
     ViewBag.Title = "Moje rezervacije";
-    string polazak = ViewBag.FilterPolazak as string;
-    string dolazak = ViewBag.FilterDolazak as string;
-    string sortBy = ViewBag.SortBy as string;
-    string dir = ViewBag.Dir as string ?? "asc";
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
 <h2>Moje rezervacije</h2>
 
 @if (ViewBag.Message != null)
 {
-    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("otkaz") ? "green" : "red")">@ViewBag.Message</p>
+    var ok = ViewBag.Message.ToString().ToLower().Contains("kreirana") ||
+             ViewBag.Message.ToString().ToLower().Contains("otkazana") ||
+             ViewBag.Message.ToString().ToLower().Contains("sačuvana") ||
+             ViewBag.Message.ToString().ToLower().Contains("sacuvana");
+    <div class="@(ok ? "alert alert-success" : "alert alert-error")">@ViewBag.Message</div>
 }
 
-<form method="get" action="@Url.Action("MyReservations","Rezervacija")">
+@using (Html.BeginForm("MyReservations", "Rezervacija", FormMethod.Get, new { @class = "form-inline" }))
+{
     <label>Mjesto polaska:</label>
-    <input type="text" name="polazak" value="@polazak" />
+    <input type="text" name="polazak" value="@ViewBag.FilterPolazak" />
+
     <label>Mjesto dolaska:</label>
-    <input type="text" name="dolazak" value="@dolazak" />
+    <input type="text" name="dolazak" value="@ViewBag.FilterDolazak" />
+
     <label>Sortiraj po:</label>
     <select name="sortBy">
         <option value="">(bez)</option>
-        <option value="Polazak" @(sortBy == "Polazak" ? "selected" : "")>Mjesto polaska</option>
-        <option value="Dolazak" @(sortBy == "Dolazak" ? "selected" : "")>Mjesto dolaska</option>
-        <option value="Datum" @(sortBy == "Datum" ? "selected" : "")>Datum/Vrijeme polaska</option>
+        <option value="polazak" @(ViewBag.SortBy == "polazak" ? "selected" : "")>Mjesto polaska</option>
+        <option value="dolazak" @(ViewBag.SortBy == "dolazak" ? "selected" : "")>Mjesto dolaska</option>
+        <option value="datum" @(ViewBag.SortBy == "datum" ? "selected" : "")>Datum/vreme polaska</option>
     </select>
+
     <select name="dir">
-        <option value="asc" @(dir == "asc" ? "selected" : "")>Rastuće</option>
-        <option value="desc" @(dir == "desc" ? "selected" : "")>Opadajuće</option>
+        <option value="asc" @(ViewBag.Dir == "asc" ? "selected" : "")>Rastuće</option>
+        <option value="desc" @(ViewBag.Dir == "desc" ? "selected" : "")>Opadajuće</option>
     </select>
-    <button type="submit">Primijeni</button>
-</form>
 
-<table border="1" cellpadding="6" cellspacing="0" style="margin-top:10px">
-    <tr>
-        <th>#</th>
-        <th>Status</th>
-        <th>Polazak</th>
-        <th>Dolazak</th>
-        <th>Datum/Vrijeme polaska</th>
-        <th>Datum rezervacije</th>
-        <th>Akcija</th>
-    </tr>
-    @foreach (var r in Model)
-    {
+    <button type="submit" class="btn btn-primary">Primijeni</button>
+}
+
+@if (Model != null && Model.Any())
+{
+    <table class="table">
         <tr>
-            <td>@r.ID</td>
-            <td>@r.Status</td>
-            <td>@r.MjestoPolaska</td>
-            <td>@r.MjestoDolaska</td>
-            <td>@r.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
-            <td>@r.DatumKreiranja.ToString("dd/MM/yyyy HH:mm")</td>
-            <td>
-                @if (r.Status == projekatWebProgramiranje.Models.StatusRezervacije.Aktivna)
-                {
-                    using (Html.BeginForm("Cancel", "Rezervacija", FormMethod.Post))
-                    {
-                        @Html.AntiForgeryToken()
-                        <input type="hidden" name="rezervacijaId" value="@r.ID" />
-                        <button type="submit">Otkaži</button>
-                    }
-                }
-                else
-                { <span>-</span>}
-            </td>
+            <th>#</th>
+            <th>Status</th>
+            <th>Polazak</th>
+            <th>Dolazak</th>
+            <th>Datum/Vrijeme polaska</th>
+            <th>Datum rezervacije</th>
+            <th>Akcija</th>
         </tr>
-    }
-</table>
 
-<p><a href="@Url.Action("Index","Putnik")">Nazad</a></p>
+        @foreach (var r in Model)
+        {
+            <tr>
+                <td>@r.ID</td>
+                <td>@r.Status</td>
+                <td>@r.MjestoPolaska</td>
+                <td>@r.MjestoDolaska</td>
+                <td>@r.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>@r.DatumKreiranja.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>
+                    @if (r.Status.ToString() == "Aktivna")
+                    {
+                        using (Html.BeginForm("Cancel", "Rezervacija", FormMethod.Post))
+                        {
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="rezervacijaId" value="@r.ID" />
+                            <button type="submit" class="btn btn-danger">Otkaži</button>
+                        }
+                    }
+                    else
+                    { <span>-</span>}
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <div class="alert alert-success" style="margin-top:10px">
+        Trenutno nema rezervacija za prikaz.
+    </div>
+}
 
+<button type="button" class="btn btn-secondary" onclick="location.href='@Url.Action("Index","Putnik")'">Nazad</button>

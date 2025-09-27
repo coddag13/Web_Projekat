@@ -2,18 +2,28 @@
 @{
     ViewBag.Title = "Polasci autobusa";
     var uloga = (string)Session["ULOGA"];
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
 <h2>Dostupni polasci</h2>
 
 @if (ViewBag.Message != null)
 {
-    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("kreiran") || ViewBag.Message.ToString().ToLower().Contains("ažuriran") || ViewBag.Message.ToString().ToLower().Contains("obrisan") ? "green" : "red")">
-        @ViewBag.Message
+    var ok = ViewBag.Message.ToString().ToLower().Contains("kreiran") ||
+             ViewBag.Message.ToString().ToLower().Contains("obrisan") ||
+             ViewBag.Message.ToString().ToLower().Contains("ažuriran") ||
+             ViewBag.Message.ToString().ToLower().Contains("azuriran");
+    <div class="@(ok ? "alert alert-success" : "alert alert-error")">@ViewBag.Message</div>
+}
+
+@if (uloga == "Sluzbenik")
+{
+    <p style="margin:10px 0 18px">
+        <a class="btn btn-primary" href="@Url.Action("Create","PolasciAutobusa")">+ Kreiraj polazak</a>
     </p>
 }
 
-<table border="1" cellpadding="6" cellspacing="0">
+<table class="table">
     <tr>
         <th>ID</th>
         <th>Datum/Vrijeme polaska</th>
@@ -39,9 +49,8 @@
 
             @if (uloga == "Sluzbenik")
             {
-                <td>
-                    <a href="@Url.Action("Delete","PolasciAutobusa", new { id = p.Id })">Obriši</a>
-                </td>
+               
+                <td><a class="btn btn-danger" href="@Url.Action("Delete","PolasciAutobusa", new { id = p.Id })">Obriši</a></td>
             }
             else if (uloga == "Putnik")
             {
@@ -50,19 +59,32 @@
                     {
                         using (Html.BeginForm("Create", "Rezervacija", FormMethod.Post))
                         {
-                            @Html.AntiForgeryToken() @* obavezno jer je akcija [ValidateAntiForgeryToken] *@
+                            @Html.AntiForgeryToken()
                             <input type="hidden" name="polazakId" value="@p.Id" />
-                            <button type="submit">Rezerviši</button>
+                            <button type="submit" class="btn btn-primary">Rezerviši</button>
                         }
                     }
                     else
-                    {
-                        <span>Nema mesta</span>
-                    }
+                    { <span>Nema mesta</span>}
                 </td>
             }
         </tr>
     }
 </table>
 
-<button type="button" onclick="history.back()">Nazad</button>
+<p>
+    @{
+        if (uloga == "Sluzbenik")
+        {
+            @Html.ActionLink("Nazad", "Index", "Sluzbenik", null, new { @class = "btn btn-secondary" })
+        }
+        else if (uloga == "Putnik")
+        {
+            @Html.ActionLink("Nazad", "Index", "Putnik", null, new { @class = "btn btn-secondary" })
+        }
+        else
+        {
+            @Html.ActionLink("Nazad", "Index", "Home", null, new { @class = "btn btn-secondary" })
+        }
+    }
+</p>

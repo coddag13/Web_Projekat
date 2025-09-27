@@ -28,5 +28,25 @@
     "DatumRodjenja": "13/09/1992",
     "Email": "sluz3@example.com",
     "Blokiran": false
+  },
+  {
+    "KorisnickoIme": "sluz4",
+    "Sifra": "s4pass",
+    "Jmbg": "1234567891012",
+    "Ime": "Sluzbeni",
+    "Prezime": "Sluzi",
+    "DatumRodjenja": "19/01/1919",
+    "Email": "exampleee@gmail.com",
+    "Blokiran": false
+  },
+  {
+    "KorisnickoIme": "sluz5",
+    "Sifra": "s5pass",
+    "Jmbg": "1234567891013",
+    "Ime": "Marko",
+    "Prezime": "Maric",
+    "DatumRodjenja": "07/12/2007",
+    "Email": "marko@example.com",
+    "Blokiran": true
   }
 ]

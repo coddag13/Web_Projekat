@@ -1,38 +1,50 @@
 ﻿@model IEnumerable<projekatWebProgramiranje.Models.ViewModels.SluzbenikRezervacijaVM>
 @{
     ViewBag.Title = "Rezervacije za polazak";
+    Layout = "~/Views/Shared/_Layout.cshtml";
     var polazakOpis = ViewBag.PolazakOpis as string;
     var polazakId = (int)ViewBag.PolazakId;
 }
 
 <h2>@polazakOpis</h2>
 
-<form method="get" action="@Url.Action("ByPolazak","Rezervacija")">
+@using (Html.BeginForm("ByPolazak", "Rezervacija", FormMethod.Get, new { @class = "form-inline" }))
+{
     <input type="hidden" name="id" value="@polazakId" />
-    <label>JMBG:</label> <input type="text" name="jmbg" />
-    <label>Ime:</label> <input type="text" name="ime" />
-    <label>Prezime:</label> <input type="text" name="prezime" />
+
+    <label>JMBG:</label>
+    <input type="text" name="jmbg" value="@Request["jmbg"]" />
+
+    <label>Ime:</label>
+    <input type="text" name="ime" value="@Request["ime"]" />
+
+    <label>Prezime:</label>
+    <input type="text" name="prezime" value="@Request["prezime"]" />
+
     <label>Status:</label>
     <select name="status">
-        <option value="">(samo aktivne)</option>
-        <option value="Aktivna">Aktivna</option>
-        <option value="Otkazana">Otkazana</option>
+        <option value="" @(string.IsNullOrEmpty(Request["status"]) ? "selected" : "")>(samo aktivne)</option>
+        <option value="Aktivna" @(Request["status"] == "Aktivna" ? "selected" : "")>Aktivna</option>
+        <option value="Otkazana" @(Request["status"] == "Otkazana" ? "selected" : "")>Otkazana</option>
     </select>
+
     <label>Sortiraj po:</label>
     <select name="sortBy">
-        <option value="Jmbg">JMBG</option>
-        <option value="Ime">Ime</option>
-        <option value="Prezime">Prezime</option>
-        <option value="Status">Status</option>
+        <option value="Jmbg" @(Request["sortBy"] == "Jmbg" ? "selected" : "")>JMBG</option>
+        <option value="Ime" @(Request["sortBy"] == "Ime" ? "selected" : "")>Ime</option>
+        <option value="Prezime" @(Request["sortBy"] == "Prezime" ? "selected" : "")>Prezime</option>
+        <option value="Status" @(Request["sortBy"] == "Status" ? "selected" : "")>Status</option>
     </select>
-    <select name="dir">
-        <option value="asc">Rastuće</option>
-        <option value="desc">Opadajuće</option>
-    </select>
-    <button type="submit">Primijeni</button>
-</form>
 
-<table border="1" cellpadding="6" cellspacing="0" style="margin-top:10px">
+    <select name="dir">
+        <option value="asc" @(Request["dir"] == "asc" ? "selected" : "")>Rastuće</option>
+        <option value="desc" @(Request["dir"] == "desc" ? "selected" : "")>Opadajuće</option>
+    </select>
+
+    <button type="submit" class="btn btn-primary">Primijeni</button>
+}
+
+<table class="table" style="margin-top:10px">
     <tr>
         <th>#</th>
         <th>JMBG</th>
@@ -52,5 +64,8 @@
     }
 </table>
 
-<button type="button" onclick="history.back()">Nazad</button>
+<div style="margin-top:8px">
+    <a href="@Url.Action("Index","Rezervacija")" class="btn btn-secondary">Nazad na listu polazaka</a>
+    <a href="@Url.Action("Index","Sluzbenik")" class="btn btn-secondary">Meni službenika</a>
+</div>
 

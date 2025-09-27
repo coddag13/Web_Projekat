@@ -1,37 +1,88 @@
 ﻿@{
     ViewBag.Title = "Putnik – meni";
     var user = (string)Session["USER"];
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<div class="role-hero">
-    <section class="role-intro">
-        <h2>Dobrodošli, @user</h2>
-        <p>Ovde možete rezervisati kartu i upravljati svojim rezervacijama.</p>
-    </section>
+<style>
+    .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 18px;
+        margin-top: 18px;
+    }
+    .menu-card {
+        background: #ffffff;
+        border-radius: 14px;
+        padding: 18px 18px 16px;
+        box-shadow: 0 6px 14px rgba(0,0,0,.08);
+        border: 1px solid rgba(0,0,0,.06);
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
 
-    <section class="role-menu">
-        <article class="role-card">
-            <h3>Rezerviši kartu</h3>
-            <p>Pregledaj dostupne polaske i rezerviši jedno mesto.</p>
-            <a href="@Url.Action("Index","PolasciAutobusa")">Rezerviši</a>
-        </article>
+        .menu-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 22px rgba(0,0,0,.12);
+        }
 
-        <article class="role-card">
-            <h3>Moje rezervacije</h3>
-            <p>Pogledaj sve svoje rezervacije (aktivne i otkazane).</p>
-            <a href="@Url.Action("MyReservations","Rezervacija")">Prikaži</a>
-        </article>
+        .menu-card h3 {
+            margin: 0 0 8px;
+            font-size: 20px;
+        }
 
-        <article class="role-card">
-            <h3>Otkaži rezervaciju</h3>
-            <p>Otkazivanje je moguće najkasnije 24h pre polaska. (Dostupno na listi „Moje rezervacije“.)</p>
-            <a href="@Url.Action("MyReservations","Rezervacija")">Idi na otkazivanje</a>
-        </article>
+        .menu-card p {
+            margin: 0 0 14px;
+            line-height: 1.45;
+        }
+    .btn {
+        display: inline-block;
+        padding: 10px 16px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+    }
 
-        <article class="role-card">
-            <h3>Odjava</h3>
-            <p>Završite sesiju i vratite se na prijavu.</p>
-            <a href="@Url.Action("Logout","Auth")">Odjavi se</a>
-        </article>
-    </section>
+    .btn-primary {
+        background: #c4493b;
+        color: #fff;
+    }
+
+        .btn-primary:hover {
+            filter: brightness(0.95);
+        }
+
+    .btn-secondary {
+        background: #6c757d;
+        color: #fff;
+    }
+
+        .btn-secondary:hover {
+            filter: brightness(0.95);
+        }
+</style>
+
+<h2 style="margin-bottom:6px">Dobrodošli, @user</h2>
+<p>Ovde možete rezervisati kartu i upravljati svojim rezervacijama.</p>
+
+<div class="menu-grid">
+
+    <article class="menu-card">
+        <h3>Rezerviši kartu</h3>
+        <p>Pregledaj dostupne polaske i rezerviši jedno mesto.</p>
+        <a class="btn btn-primary" href="@Url.Action("Index","PolasciAutobusa")">Pregled polazaka</a>
+    </article>
+
+    <article class="menu-card">
+        <h3>Moje rezervacije</h3>
+        <p>Pregled, filtriranje i <b>otkazivanje</b> rezervacija (moguće najkasnije 24h pre polaska).</p>
+        <a class="btn btn-primary" href="@Url.Action("MyReservations","Rezervacija")">Otvori</a>
+    </article>
+
+    <article class="menu-card">
+        <h3>Odjava</h3>
+        <p>Završite sesiju i vratite se na stranicu za prijavu.</p>
+        <a class="btn btn-secondary" href="@Url.Action("Logout","Auth")">Odjavi se</a>
+    </article>
+
 </div>

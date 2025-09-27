@@ -1,20 +1,40 @@
 ﻿@{
     ViewBag.Title = "Prijava";
+    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<h2>Prijava</h2>
+<div class="auth-wrap">
+    <div class="auth-card">
+        <h2>Prijava na sistem</h2>
+        <p class="auth-sub">Unesi svoje podatke i pristupi nalogu.</p>
 
-@if (ViewBag.Message != null)
-{
-    <p style="color:red">@ViewBag.Message</p>
+        @if (ViewBag.Message != null)
+        {
+            <div class="auth-msg auth-msg--error">@ViewBag.Message</div>
+        }
+
+        @using (Html.BeginForm("Login", "Auth", FormMethod.Post, new { @class = "auth-form" }))
+        {
+            @Html.AntiForgeryToken()
+
+            <label for="username">Korisničko ime</label>
+            <input type="text" id="username" name="username" required />
+
+            <label for="password">Šifra</label>
+            <input type="password" id="password" name="password" required />
+
+            <button type="submit" class="auth-btn">Prijavi se</button>
+        }
+
+        <div class="auth-alt">
+            Nemaš nalog?
+            <a href="@Url.Action("Register","Auth")">Registruj se</a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById('username')?.focus();
+    </script>
 }
-
-@using (Html.BeginForm("Login", "Auth", FormMethod.Post))
-{
-    <p>Korisničko ime: <input type="text" name="username" /></p>
-    <p>Lozinka: <input type="password" name="password" /></p>
-    <input type="submit" value="Prijavi se" />
-}
-
-<p>Nemate nalog? <a href="@Url.Action("Register", "Auth")">Registrujte se ovde</a></p>
-

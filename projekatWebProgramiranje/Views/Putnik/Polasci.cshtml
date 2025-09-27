@@ -1,43 +1,65 @@
 ﻿@model IEnumerable<projekatWebProgramiranje.Models.PolazakAutobusa>
 @{
     ViewBag.Title = "Dostupni polasci";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    // detekcija pozitvne/negativne poruke
+    var rawMsg = ViewBag.Message as string;
+    var ok = false;
+    if (!string.IsNullOrWhiteSpace(rawMsg))
+    {
+        var m = rawMsg.ToLower();
+        ok = m.Contains("uspe") || m.Contains("uspje") || m.Contains("kreiran") || m.Contains("sačuvan") || m.Contains("sacuvan");
+    }
 }
+
 <h2>Dostupni polasci</h2>
 
-@if (ViewBag.Message != null)
+@if (!string.IsNullOrWhiteSpace(rawMsg))
 {
-    <p style="color:@(ViewBag.Message.ToString().ToLower().Contains("usp") ? "green" : "red")">@ViewBag.Message</p>
+    <div class="@(ok ? "alert alert-success" : "alert alert-error")">@rawMsg</div>
 }
 
-<table border="1" cellpadding="6" cellspacing="0">
-    <tr>
-        <th>ID</th>
-        <th>Datum/Vrijeme polaska</th>
-        <th>Očekivani dolazak</th>
-        <th>Mjesto polaska</th>
-        <th>Mjesto dolaska</th>
-        <th>Slobodna mjesta</th>
-        <th>Akcija</th>
-    </tr>
-    @foreach (var p in Model)
-    {
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-error">Trenutno nema dostupnih polazaka.</div>
+}
+else
+{
+    <table class="table">
         <tr>
-            <td>@p.Id</td>
-            <td>@p.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
-            <td>@p.OcekivaniDolazak.ToString("dd/MM/yyyy HH:mm")</td>
-            <td>@p.MjestoPolaska</td>
-            <td>@p.MjestoDolaska</td>
-            <td>@p.SlobodnaMjesta / @p.BrojMjesta</td>
-            <td>
-                @using (Html.BeginForm("Create", "Rezervacija", FormMethod.Post))
-                {
-                    @Html.AntiForgeryToken()
-                    <input type="hidden" name="polazakId" value="@p.Id" />
-                    <button type="submit" @(p.SlobodnaMjesta <= 0 ? "disabled" : "")>Rezerviši</button>
-                }
-            </td>
+            <th>ID</th>
+            <th>Datum/Vrijeme polaska</th>
+            <th>Očekivani dolazak</th>
+            <th>Mjesto polaska</th>
+            <th>Mjesto dolaska</th>
+            <th>Slobodna/Ukupno</th>
+            <th>Akcija</th>
         </tr>
-    }
-</table>
 
-<p><a href="@Url.Action("Index","Putnik")">Nazad</a></p>
+        @foreach (var p in Model)
+        {
+            var nemaMesta = p.SlobodnaMjesta <= 0;
+            <tr>
+                <td>@p.Id</td>
+                <td>@p.DatumVrijemePolaska.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>@p.OcekivaniDolazak.ToString("dd/MM/yyyy HH:mm")</td>
+                <td>@p.MjestoPolaska</td>
+                <td>@p.MjestoDolaska</td>
+                <td>@p.SlobodnaMjesta / @p.BrojMjesta</td>
+                <td>
+                    @using (Html.BeginForm("Create", "Rezervacija", FormMethod.Post))
+                    {
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="polazakId" value="@p.Id" />
+                        <button type="submit" class="btn btn-primary" @(nemaMesta ? "disabled=\"disabled\"" : null)>
+                            @(nemaMesta ? "Nema mesta" : "Rezerviši")
+                        </button>
+                    }
+                </td>
+            </tr>
+        }
+    </table>
+}
+
+<a href="@Url.Action("Index","Putnik")" class="btn btn-secondary">Nazad</a>
