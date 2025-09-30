@@ -1,0 +1,581 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|d:\\web\\projekatweb\\projekatwebprogramiranje\\projekatwebprogramiranje\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\services\\authservices\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\services\\authservices\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\services\\authservices\\registerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\services\\authservices\\registerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\services\\rezervacijeservices\\rezervacijaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\services\\rezervacijeservices\\rezervacijaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\statusrezervacije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\statusrezervacije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\sluzbenik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\sluzbenik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\rezervacija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\rezervacija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\putnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\putnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\polazakautobusa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\polazakautobusa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\viewmodels\\sluzbenikrezervacijavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\viewmodels\\sluzbenikrezervacijavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\models\\viewmodels\\prikazrezervacije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\models\\viewmodels\\prikazrezervacije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\putnik\\polasci.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\putnik\\polasci.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\rezervacija\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\rezervacija\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\rezervacija\\bypolazak.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\rezervacija\\bypolazak.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\polasciautobusa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\polasciautobusa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\app_data\\putnici.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\app_data\\putnici.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\auth\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\auth\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\admin\\sluzbenici.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\admin\\sluzbenici.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\admin\\editsluzbenik.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\admin\\editsluzbenik.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\admin\\createsluzbenik.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\admin\\createsluzbenik.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\sluzbenik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\sluzbenik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\app_data\\administratori.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\app_data\\administratori.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\rezervacija\\myreservations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\rezervacija\\myreservations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\polasciautobusa\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\polasciautobusa\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\views\\polasciautobusa\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\views\\polasciautobusa\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\controllers\\polasciautobusacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\controllers\\polasciautobusacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\app_data\\sluzbenici.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\app_data\\sluzbenici.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatwebprogramiranje\\app_data\\polasci.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B27366C4-DE05-421E-BE71-91AC0ABCAEC3}|projekatWebProgramiranje\\projekatWebProgramiranje.csproj|solutionrelative:projekatwebprogramiranje\\app_data\\polasci.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:41.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Services\\AuthServices\\LoginService.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Services\\AuthServices\\LoginService.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Services\\AuthServices\\LoginService.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Services\\AuthServices\\LoginService.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:32.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterService.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Services\\AuthServices\\RegisterService.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Services\\AuthServices\\RegisterService.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Services\\AuthServices\\RegisterService.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Services\\AuthServices\\RegisterService.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAwwGoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:23.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RezervacijaService.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Services\\RezervacijeServices\\RezervacijaService.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Services\\RezervacijeServices\\RezervacijaService.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Services\\RezervacijeServices\\RezervacijaService.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Services\\RezervacijeServices\\RezervacijaService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:14.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatusRezervacije.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\StatusRezervacije.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\StatusRezervacije.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\StatusRezervacije.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\StatusRezervacije.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:10.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sluzbenik.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Sluzbenik.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\Sluzbenik.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Sluzbenik.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\Sluzbenik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:09.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Rezervacija.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Rezervacija.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\Rezervacija.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Rezervacija.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\Rezervacija.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:07.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Putnik.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Putnik.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\Putnik.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Putnik.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\Putnik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:05.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PolazakAutobusa.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\PolazakAutobusa.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\PolazakAutobusa.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\PolazakAutobusa.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\PolazakAutobusa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:03.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Administrator.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Administrator.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\Administrator.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\Administrator.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\Administrator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:41:00.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SluzbenikRezervacijaVM.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\ViewModels\\SluzbenikRezervacijaVM.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\ViewModels\\SluzbenikRezervacijaVM.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\ViewModels\\SluzbenikRezervacijaVM.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\ViewModels\\SluzbenikRezervacijaVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:40:58.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PrikazRezervacije.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\ViewModels\\PrikazRezervacije.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Models\\ViewModels\\PrikazRezervacije.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Models\\ViewModels\\PrikazRezervacije.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Models\\ViewModels\\PrikazRezervacije.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:40:56.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\PolasciAutobusa\\Delete.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\PolasciAutobusa\\Delete.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\PolasciAutobusa\\Delete.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\PolasciAutobusa\\Delete.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:08:10.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Rezervacija\\Index.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Rezervacija\\Index.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Rezervacija\\Index.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Rezervacija\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwCUAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:26:18.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MyReservations.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Rezervacija\\MyReservations.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Rezervacija\\MyReservations.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Rezervacija\\MyReservations.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Rezervacija\\MyReservations.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFcAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:52:22.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Site.css",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Content\\Site.css",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Content\\Site.css",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Content\\Site.css",
+              "RelativeToolTip": "projekatWebProgramiranje\\Content\\Site.css",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAcwGMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-27T20:07:48.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\PolasciAutobusa\\Index.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\PolasciAutobusa\\Index.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\PolasciAutobusa\\Index.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\PolasciAutobusa\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:51:37.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Polasci.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Putnik\\Polasci.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Putnik\\Polasci.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Putnik\\Polasci.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Putnik\\Polasci.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:44:11.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ByPolazak.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Rezervacija\\ByPolazak.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Rezervacija\\ByPolazak.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Rezervacija\\ByPolazak.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Rezervacija\\ByPolazak.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T22:17:18.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditSluzbenik.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\EditSluzbenik.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Admin\\EditSluzbenik.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\EditSluzbenik.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Admin\\EditSluzbenik.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:14:50.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "putnici.json",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\putnici.json",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\App_Data\\putnici.json",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\putnici.json",
+              "RelativeToolTip": "projekatWebProgramiranje\\App_Data\\putnici.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T22:48:28.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Sluzbenici.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\Sluzbenici.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Admin\\Sluzbenici.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\Sluzbenici.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Admin\\Sluzbenici.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAcwFwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:19:22.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwDkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:42:09.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:25:50.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Auth\\Index.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Auth\\Index.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Auth\\Index.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Auth\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:06:19.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:32:39.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Sluzbenik\\Index.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Sluzbenik\\Index.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Sluzbenik\\Index.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Sluzbenik\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T22:11:20.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T22:11:40.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\PolasciAutobusa\\Create.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\PolasciAutobusa\\Create.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\PolasciAutobusa\\Create.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\PolasciAutobusa\\Create.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:07:36.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateSluzbenik.cshtml",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\CreateSluzbenik.cshtml",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Views\\Admin\\CreateSluzbenik.cshtml",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Views\\Admin\\CreateSluzbenik.cshtml",
+              "RelativeToolTip": "projekatWebProgramiranje\\Views\\Admin\\CreateSluzbenik.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T22:14:27.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "administratori.json",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\administratori.json",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\App_Data\\administratori.json",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\administratori.json",
+              "RelativeToolTip": "projekatWebProgramiranje\\App_Data\\administratori.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T22:06:01.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:06:36.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PolasciAutobusaController.cs",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Controllers\\PolasciAutobusaController.cs",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\Controllers\\PolasciAutobusaController.cs",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\Controllers\\PolasciAutobusaController.cs",
+              "RelativeToolTip": "projekatWebProgramiranje\\Controllers\\PolasciAutobusaController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:47:22.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "polasci.json",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\polasci.json",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\App_Data\\polasci.json",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\polasci.json",
+              "RelativeToolTip": "projekatWebProgramiranje\\App_Data\\polasci.json",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T20:11:14.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "sluzbenici.json",
+              "DocumentMoniker": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\sluzbenici.json",
+              "RelativeDocumentMoniker": "projekatWebProgramiranje\\App_Data\\sluzbenici.json",
+              "ToolTip": "D:\\web\\projekatWeb\\projekatWebProgramiranje\\projekatWebProgramiranje\\App_Data\\sluzbenici.json",
+              "RelativeToolTip": "projekatWebProgramiranje\\App_Data\\sluzbenici.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T20:58:54.946Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
