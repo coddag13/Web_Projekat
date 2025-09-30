@@ -120,7 +120,7 @@ namespace projekatWebProgramiranje.Controllers
                 if (_repo.FindByEmail(email) != null && !stari.Email.Equals(email, StringComparison.OrdinalIgnoreCase))
                     throw new Exception("Email već postoji.");
 
-                // menjamo samo dozvoljena polja
+                //samo dozvoljena polja
                 stari.Sifra = sifra;
                 stari.Ime = ime;
                 stari.Prezime = prezime;

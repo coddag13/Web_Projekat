@@ -21,7 +21,7 @@ namespace projekatWebProgramiranje.Helpers
         public static JsonSerializerSettings DateTimeSettings()
         {
             var s = new JsonSerializerSettings();
-            // Ako koristiš enum StatusRezervacije kao string u JSON-u:
+          
             s.Converters.Add(new StringEnumConverter());
             s.Converters.Add(new StrictDateTimeConverter("dd/MM/yyyy HH:mm", "dd/MM/yyyy"));
             return s;

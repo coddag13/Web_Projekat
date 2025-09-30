@@ -10,7 +10,7 @@ h1, h2, h3 {
     margin: 0;
 }
 
-/* Header – bez slike, samo background */
+/* Header */
 .header {
     width: 100%;
     background: linear-gradient(to right, #7b241c, #922b21);
@@ -53,7 +53,7 @@ h1, h2, h3 {
     font-size: 14px;
 }
 
-/* ===== Auth screens (login & register) ===== */
+/* Auth screens (login & register)*/
 .auth-wrap {
     display: grid;
     place-items: center;
@@ -164,7 +164,7 @@ h1, h2, h3 {
     font-size: 12px;
 }
 
-/* ===== UI kit: tabela, forme, dugmad, alert poruke ===== */
+/* UI kit */
 .table {
     width: 100%;
     border-collapse: collapse;
@@ -287,22 +287,22 @@ h1, h2, h3 {
     color: #7b241c;
     border: 1px solid #f5c6cb
 }
-/* ===== HERO HEADER (bez slika) ===== */
+/* =====  HEADER ===== */
 .hero {
     position: relative;
     width: 100%;
-    min-height: 220px; /* možeš 240–280px po želji */
+    min-height: 220px; 
     display: grid;
     place-items: center;
     overflow: hidden;
 }
 
-/* pozadina: blagi gradient + ukrasne linije */
+/* pozadina */
 .hero__bg {
     position: absolute;
     inset: 0;
     background: radial-gradient(1200px 300px at -10% 0%, rgba(255,255,255,0.12), transparent 60%), radial-gradient(1200px 300px at 110% 100%, rgba(255,255,255,0.10), transparent 60%), repeating-linear-gradient(135deg, rgba(255,255,255,.07) 0 6px, rgba(255,255,255,0) 6px 12px), linear-gradient(90deg, #7b241c, #922b21);
-    /* donji talas/ugao */
+   
 }
 
 .hero::after {
@@ -340,7 +340,7 @@ h1, h2, h3 {
         opacity: .95;
     }
 
-/* responsivnost */
+
 @media (max-width:768px) {
     .hero {
         min-height: 200px;

@@ -24,16 +24,16 @@ namespace projekatWebProgramiranje.Services.AuthServices
         /// </summary>
         public class LoginResult
         {
-            /// <summary>Da li je prijava uspešna.</summary>
+           
             public bool Success { get; set; }
 
-            /// <summary>Uloga prijavljenog korisnika: "Admin", "Sluzbenik", "Putnik". Prazno ako nije uspeh.</summary>
+       
             public string Role { get; set; }
 
-            /// <summary>Korisničko ime. Prazno ako nije uspeh.</summary>
+           
             public string Username { get; set; }
 
-            /// <summary>Opis greške ili informativna poruka.</summary>
+           
             public string Message { get; set; }
         }
 
@@ -56,7 +56,7 @@ namespace projekatWebProgramiranje.Services.AuthServices
             }
 
             // 1) Administrator
-            // Dozvoljen login samo ako kredencijali odgovaraju zapisu u administratori.json
+            
             if (_adminRepo.ValidateCredentials(username, password))
             {
                 return new LoginResult

@@ -66,7 +66,7 @@ namespace projekatWebProgramiranje.Repositories
                             s.Email.Equals(izmena.Email, StringComparison.OrdinalIgnoreCase)))
                 throw new Exception("E-mail adresa je već zauzeta.");
 
-            // Ne menjamo KorisnickoIme i JMBG
+            // Ne mijenjamo KorisnickoIme i JMBG
             stari.Sifra = izmena.Sifra;
             stari.Ime = izmena.Ime;
             stari.Prezime = izmena.Prezime;

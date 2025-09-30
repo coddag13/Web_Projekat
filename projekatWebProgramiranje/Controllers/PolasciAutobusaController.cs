@@ -18,7 +18,7 @@ namespace projekatWebProgramiranje.Controllers
         private bool IsSluzbenik() => (string)Session["ULOGA"] == "Sluzbenik";
 
         // GET: /PolasciAutobusa
-        // Svi ulogovani mogu da vide listu polazaka
+   
         public ActionResult Index()
         {
             if (NotLogged()) return RedirectToAction("Index", "Auth");
@@ -58,7 +58,7 @@ namespace projekatWebProgramiranje.Controllers
             }
         }
 
-        // GET: /PolasciAutobusa/Delete/5  (samo SLUŽBENIK) — prikaz potvrde
+        // GET: /PolasciAutobusa/Delete/5  (samo SLUŽBENIK) 
         public ActionResult Delete(int? id)
         {
             if (id == null)

@@ -10,10 +10,10 @@ namespace projekatWebProgramiranje.Models
         public int Id { get; set; }                         // jedinstven ID polaska
         public DateTime DatumVrijemePolaska { get; set; }     // format: dd/MM/yyyy HH:mm
         public DateTime OcekivaniDolazak { get; set; }      // format: dd/MM/yyyy HH:mm
-        public string MjestoPolaska { get; set; }            // adresa mesta polaska
-        public string MjestoDolaska { get; set; }            // adresa mesta dolaska
-        public int BrojMjesta { get; set; }                  // ukupan broj sedišta u autobusu
-        public int SlobodnaMjesta { get; set; }              // trenutno raspoloživa mesta
+        public string MjestoPolaska { get; set; }            // adresa mjesta polaska
+        public string MjestoDolaska { get; set; }            // adresa mjesta dolaska
+        public int BrojMjesta { get; set; }                  // ukupan broj sjedišta u autobusu
+        public int SlobodnaMjesta { get; set; }              // trenutno raspoloživa mjesta
 
         
         public PolazakAutobusa() { }

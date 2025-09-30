@@ -23,7 +23,7 @@ namespace projekatWebProgramiranje.Repositories
                 );
             }
 
-            // Učitavanje
+          
             public List<Rezervacija> GetAll()
             {
                 if (!File.Exists(_filePath))
@@ -35,7 +35,7 @@ namespace projekatWebProgramiranje.Repositories
                        ?? new List<Rezervacija>();
             }
 
-            // Sačuvaj sve
+          
             private void SaveAll(List<Rezervacija> lista)
             {
                
@@ -43,14 +43,14 @@ namespace projekatWebProgramiranje.Repositories
                 File.WriteAllText(_filePath, json);
             }
 
-            // Pretraga rezervacije
+
             public Rezervacija GetById(int id)
             {
                 return GetAll().FirstOrDefault(r => r.Id == id);
             }
             
 
-            // Rezervacije za datog putnika
+  
             public List<Rezervacija> GetByPutnik(string putnikKorisnickoIme)
             {
                 return GetAll()
@@ -58,13 +58,13 @@ namespace projekatWebProgramiranje.Repositories
                     .ToList();
             }
 
-            // Rezervacije za dati polazak
+            
             public List<Rezervacija> GetByPolazak(int polazakId)
             {
                 return GetAll().Where(r => r.PolazakId == polazakId).ToList();
             }
 
-            // Dodavanje
+    
             public void Add(Rezervacija nova)
             {
                 var lista = GetAll();
@@ -76,7 +76,7 @@ namespace projekatWebProgramiranje.Repositories
                 SaveAll(lista);
             }
 
-            // Ažuriranje
+          
             public void Update(Rezervacija izmena)
             {
                 var lista = GetAll();
@@ -90,7 +90,7 @@ namespace projekatWebProgramiranje.Repositories
                 SaveAll(lista);
             }
 
-            // Postavljanje statusa
+         
             public void SetStatus(int rezervacijaId, StatusRezervacije status)
             {
                 var lista = GetAll();
@@ -102,7 +102,7 @@ namespace projekatWebProgramiranje.Repositories
                 SaveAll(lista);
             }
 
-            // Kreiranje id za rezervacije
+           
             public int GenerateNextId(int startFrom = 1000)
             {
                 var all = GetAll();
